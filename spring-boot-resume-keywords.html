@@ -71,98 +71,87 @@
       <article class="legal-card seo-resource-card">
         <p class="eyebrow">JavaJobFit Resource</p>
         <h1>Spring Boot Resume Keywords</h1>
-        <p>Spring Boot is rarely a single keyword on a job description. Hiring teams also look for REST API design, DTOs, validation, transactions, JPA mappings, testing, logging, and deployment habits. A strong resume shows where you used Spring Boot and what the API or service actually achieved.</p>
+        <p>Almost every Java backend job mentions Spring Boot, so writing "Spring Boot" on your resume does not set you apart. What does is showing which parts of the Spring ecosystem you used and what you built with them: the API, the data layer, the security, the tests, and how it was deployed. This page lists the Spring Boot keywords job descriptions use most, grouped by area, with bullet examples for each.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Who this page is for</h2>
-        <p>Java developers applying for Spring Boot backend roles, including 1-3 year developers, mid-level engineers, and backend developers moving from generic Java to production services.</p>
+        <p>Java developers applying for Spring Boot backend roles, from freshers with project experience to mid-level engineers moving from older Java stacks to Spring Boot services.</p>
 
-        <h2>Important Java/backend keywords</h2>
-        <p>
-          Use keywords as evidence, not decoration. If a target job repeats a term and you have real experience
-          with it, place it in your summary, skills section, or project bullets where it makes sense.
-        </p>
+        <h2>Spring Boot keywords, grouped by area</h2>
+        <p><strong>Web and API layer</strong></p>
         <ul>
-              <li>Spring Boot</li>
-              <li>Spring MVC</li>
-              <li>Spring Data JPA</li>
-              <li>Spring Security</li>
-              <li>RESTful APIs</li>
-              <li>DTOs</li>
-              <li>Bean Validation</li>
-              <li>Swagger/OpenAPI</li>
-              <li>JUnit</li>
-              <li>Mockito</li>
-              <li>Docker</li>
-              <li>CI/CD</li>
+          <li>Spring Boot, Spring MVC, RESTful APIs</li>
+          <li><code>@RestController</code>, request/response DTOs</li>
+          <li>Bean Validation (<code>@Valid</code>, <code>@NotNull</code>)</li>
+          <li>Global exception handling with <code>@ControllerAdvice</code></li>
+          <li>OpenAPI/Swagger, API versioning, pagination</li>
+        </ul>
+        <p><strong>Data layer</strong></p>
+        <ul>
+          <li>Spring Data JPA, Hibernate, JPQL, native queries</li>
+          <li><code>@Transactional</code>, entity relationships, lazy loading, N+1 queries</li>
+          <li>Flyway or Liquibase migrations</li>
+          <li>Spring Cache with Redis</li>
+        </ul>
+        <p><strong>Security</strong></p>
+        <ul>
+          <li>Spring Security, JWT, OAuth2, role-based access</li>
+          <li>CORS configuration, password hashing</li>
+        </ul>
+        <p><strong>Testing</strong></p>
+        <ul>
+          <li>JUnit 5, Mockito, <code>@SpringBootTest</code>, <code>@WebMvcTest</code>, <code>@DataJpaTest</code></li>
+          <li>MockMvc, Testcontainers</li>
+        </ul>
+        <p><strong>Production and deployment</strong></p>
+        <ul>
+          <li>Spring Boot Actuator, health checks, Micrometer metrics</li>
+          <li>Profiles and externalised configuration</li>
+          <li>Docker, CI/CD, Kubernetes</li>
+          <li>Logging with SLF4J and Logback</li>
+        </ul>
+        <p><strong>Microservices (only if you built more than one service)</strong></p>
+        <ul>
+          <li>Spring Cloud, OpenFeign, service discovery, API gateway</li>
+          <li>Resilience4j circuit breakers and retries</li>
+          <li>Spring Kafka or Spring AMQP for messaging</li>
         </ul>
 
-        <h2>Good vs bad resume bullet example</h2>
-        <p><strong>Weak:</strong> Spring Boot, REST, JPA, JUnit, Docker.</p>
-        <p><strong>Stronger:</strong> Developed Spring Boot REST endpoints with DTO mapping, Bean Validation, global exception handling, and Spring Data JPA queries; added Swagger docs and Mockito tests for service-layer rules.</p>
-        <p>
-          The stronger version names the technology, the backend behavior, and the result or engineering practice.
-          That is easier for an ATS to match and easier for an interviewer to discuss.
-        </p>
+        <h2>Turn keywords into bullets</h2>
+        <p>A keyword in your skills list helps an ATS match you. The same keyword inside a bullet convinces the person reading it. Examples by area:</p>
+        <p><strong>API:</strong> Built Spring Boot REST endpoints for customer onboarding with DTO mapping, Bean Validation and a <code>@ControllerAdvice</code> handler that returns consistent 400 and 409 error responses.</p>
+        <p><strong>Data:</strong> Fixed an N+1 query in a Spring Data JPA listing endpoint with an entity graph, and added Flyway migrations so every environment gets the same schema.</p>
+        <p><strong>Security:</strong> Added Spring Security with JWT authentication and role-based access to admin endpoints, with MockMvc tests for allowed and denied requests.</p>
+        <p><strong>Testing:</strong> Raised service-layer test coverage with JUnit 5 and Mockito, and added Testcontainers-based PostgreSQL tests for the repository queries that had caused production bugs.</p>
+        <p><strong>Production:</strong> Exposed Actuator health and Micrometer metrics, containerised the service with Docker, and set up a CI pipeline that runs tests before every deploy.</p>
+
+        <h2>Keywords to match by experience level</h2>
+        <ul>
+          <li><strong>Fresher or 1 year:</strong> Spring Boot, REST APIs, Spring Data JPA, Hibernate, validation, exception handling, JUnit, Mockito, MySQL or PostgreSQL.</li>
+          <li><strong>2 to 4 years:</strong> add Spring Security, Flyway, Redis caching, Docker, CI/CD, Actuator, and Kafka if you used it.</li>
+          <li><strong>5+ years:</strong> add microservices patterns, Spring Cloud, Resilience4j, performance tuning, and observability, with bullets that show your decisions.</li>
+        </ul>
 
         <h2>Common mistakes</h2>
         <ul>
-              <li>Treating the skills section as a keyword dump.</li>
-              <li>Forgetting test and deployment keywords.</li>
-              <li>Using Spring Boot bullets without mentioning API behavior or data access.</li>
-              <li>Claiming microservices when the project was a single module.</li>
+          <li>Writing only "Spring Boot" when the job asks for Spring Security, Spring Data JPA, or Spring Cloud by name.</li>
+          <li>Claiming microservices for a single Spring Boot application with several packages.</li>
+          <li>No testing keywords at all, even though most Spring Boot job descriptions ask for JUnit or Mockito.</li>
+          <li>Listing annotations without saying what the API or service actually did.</li>
+          <li>Leaving out deployment: Docker, CI/CD, Actuator. Teams want people who can get code to production.</li>
         </ul>
 
         <h2>How JavaJobFit helps</h2>
-        <p>JavaJobFit compares your resume to a Spring Boot job post and shows which framework, API, testing, and deployment keywords are missing. The goal is not stuffing; it is adding truthful proof where the job needs it.</p>
-        <p>
-          The score is an ATS-style estimate, not a promise of recruiter response, interview selection, or job offer.
-          Use it as a fast editing guide before you apply.
-        </p>
+        <p>Paste your resume and a Spring Boot job description. JavaJobFit shows which framework, data, testing and deployment keywords from that job are missing from your resume, and suggests bullets that add them truthfully. It is a guide for editing, not a promise of interviews.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
-
-        <h2>Where to place these keywords</h2>
-        <p>
-          Put the most important keywords in three places: a short summary, a grouped skills section, and
-          real achievement bullets. The summary helps a recruiter understand your direction quickly. The
-          skills section helps with scanning. The bullet section proves that the skill was actually used.
-          For example, Spring Boot in a skills list is useful, but Spring Boot inside a bullet about API
-          validation, JPA queries, testing, or production debugging is much stronger.
-        </p>
-
-        <h2>Quick editing checklist</h2>
-        <ul>
-          <li>Compare your resume with one job description, not ten jobs at once.</li>
-          <li>Add only skills you can explain with a project, ticket, internship, or work example.</li>
-          <li>Replace vague verbs like “worked on” with built, implemented, tested, optimized, documented, or supported.</li>
-          <li>Mention the backend object of the work: API, service, query, consumer, deployment, dashboard, or bug fix.</li>
-          <li>Keep the resume readable for humans; the goal is clear evidence, not a keyword wall.</li>
-        </ul>
 
         <h2>Related Java resume resources</h2>
         <ul>
-              <li><a href="java-developer-resume-checker.html">Java Developer Resume Checker</a></li>
-              <li><a href="microservices-java-resume-keywords.html">Microservices Java Resume Keywords</a></li>
+              <li><a href="spring-boot-developer-resume.html">Spring Boot Developer Resume</a></li>
               <li><a href="hibernate-jpa-resume-keywords.html">Hibernate JPA Resume Keywords</a></li>
+              <li><a href="microservices-java-resume-keywords.html">Microservices Java Resume Keywords</a></li>
               <li><a href="rest-api-resume-bullet-examples.html">REST API Resume Bullet Examples</a></li>
         </ul>
-
-        <h2>Java resume FAQ</h2>
-        <p>
-          <strong>Should I use the same resume for every Java job?</strong> No. Keep one honest master resume,
-          but tailor the visible bullets and skills for each target role. A Spring Boot API job, a Kafka-heavy
-          platform job, and a fresher trainee job will not reward the same wording.
-        </p>
-        <p>
-          <strong>Should I include every keyword from the job description?</strong> Include only the ones you can
-          support with real work, internship, coursework, or project evidence. If you are still learning a skill,
-          mention it in a project context rather than presenting it as production expertise.
-        </p>
-        <p>
-          <strong>What is the fastest useful improvement?</strong> Rewrite one vague bullet into a specific backend
-          bullet. Name the Java/Spring tool, the API or data problem, the test or deployment practice, and the
-          result. One strong bullet is better than five generic lines.
-        </p>
 
         <h2>Privacy note</h2>
         <p>Raw resume text and job descriptions are not stored. Do not paste passwords, IDs, secrets, or highly sensitive personal data.</p>
@@ -175,5 +164,24 @@
         <a href="contact.html">Contact</a>
       </footer>
     </main>
+    <script>
+      (() => {
+        const params = new URLSearchParams(window.location.search);
+        const body = JSON.stringify({
+          eventName: "guide_page_viewed",
+          pagePath: window.location.pathname,
+          source: params.get("source") || "static_page",
+          utmSource: params.get("utm_source") || "",
+          utmMedium: params.get("utm_medium") || "",
+          utmCampaign: params.get("utm_campaign") || ""
+        });
+        const url = "https://java-job-fit.onrender.com/api/events";
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon(url, new Blob([body], { type: "application/json" }));
+        } else {
+          fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: true }).catch(() => {});
+        }
+      })();
+    </script>
   </body>
 </html>

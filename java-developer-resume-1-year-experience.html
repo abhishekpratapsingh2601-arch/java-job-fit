@@ -71,98 +71,86 @@
       <article class="legal-card seo-resource-card">
         <p class="eyebrow">JavaJobFit Resource</p>
         <h1>Java Developer Resume for 1 Year Experience</h1>
-        <p>With one year of Java experience, your resume should show learning speed and real contribution. You may not own architecture yet, but you can show bug fixes, small APIs, tests, database changes, support tickets, and production awareness.</p>
+        <p>At one year, nobody expects you to have designed a system. A recruiter reading your resume is asking one question: <strong>can this person pick up a ticket and finish it without hand-holding?</strong> Your resume should answer that with specific Java and Spring Boot work, not with a long list of technologies.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Who this page is for</h2>
-        <p>Java developers with internships, trainee experience, or about one year of professional backend work.</p>
+        <p>Developers with roughly 6 to 18 months of Java work: first job after college, a trainee or graduate programme at a service company, an internship that turned into a full-time role, or a first year spent mostly on support and bug fixes.</p>
 
-        <h2>Important Java/backend keywords</h2>
-        <p>
-          Use keywords as evidence, not decoration. If a target job repeats a term and you have real experience
-          with it, place it in your summary, skills section, or project bullets where it makes sense.
-        </p>
+        <h2>The layout that works at one year</h2>
         <ul>
-              <li>Java</li>
-              <li>Spring Boot</li>
-              <li>Bug fixes</li>
-              <li>REST endpoint</li>
-              <li>SQL query</li>
-              <li>JUnit</li>
-              <li>Mockito</li>
-              <li>Git</li>
-              <li>Code review</li>
-              <li>Production support</li>
-              <li>Documentation</li>
-              <li>Agile</li>
+          <li><strong>One page.</strong> At this level a second page is almost always college details and repeated skills.</li>
+          <li><strong>Order:</strong> summary, skills, work experience, one or two projects, education. Experience goes above projects now, even if your projects feel more impressive.</li>
+          <li><strong>Keep one college project only if it adds something your job does not show</strong>, such as Spring Security, Docker, or a deployed app. Drop the rest.</li>
+          <li><strong>Remove</strong> objective statements, hobbies, a photo, date of birth, and "declaration" lines. They take space and add nothing for a backend role.</li>
         </ul>
 
-        <h2>Good vs bad resume bullet example</h2>
-        <p><strong>Weak:</strong> Worked on tasks assigned by senior developers.</p>
-        <p><strong>Stronger:</strong> Implemented small Spring Boot API changes, fixed SQL query bugs, added JUnit tests for service methods, and documented deployment checks for recurring support issues.</p>
-        <p>
-          The stronger version names the technology, the backend behavior, and the result or engineering practice.
-          That is easier for an ATS to match and easier for an interviewer to discuss.
-        </p>
+        <h2>A summary you can adapt</h2>
+        <p>Two lines, specific to the job you are applying for:</p>
+        <p><em>Java developer with 1 year of experience building and maintaining Spring Boot REST services backed by MySQL. Comfortable with JPA, JUnit/Mockito testing, Git-based code review, and debugging production issues from logs.</em></p>
+        <p>Every phrase in that summary is something an interviewer can ask about. That is the point: only write what you can explain for ten minutes.</p>
 
-        <h2>Common mistakes</h2>
+        <h2>Skills section: group it, keep it honest</h2>
         <ul>
-              <li>Trying to sound senior too early.</li>
-              <li>Ignoring support and debugging work that proves reliability.</li>
-              <li>Listing tools without describing tasks.</li>
-              <li>Not showing what changed because of your work.</li>
+          <li><strong>Languages:</strong> Java 8/11/17 (whichever you actually used), SQL</li>
+          <li><strong>Frameworks:</strong> Spring Boot, Spring MVC, Spring Data JPA, Hibernate</li>
+          <li><strong>Database:</strong> MySQL or PostgreSQL</li>
+          <li><strong>Testing:</strong> JUnit 5, Mockito, Postman</li>
+          <li><strong>Tools:</strong> Git, Maven or Gradle, IntelliJ, Jira</li>
+        </ul>
+        <p>Leave out tools you touched once in a training session. At one year, an interviewer will pick any word on your resume and ask "where did you use this?" Kafka, Kubernetes, or AWS with no story behind them usually hurt more than they help.</p>
+
+        <h2>Turn first-year tasks into real bullets</h2>
+        <p>Most first-year work sounds small when you describe it vaguely. Described precisely, the same work shows you are productive.</p>
+        <p><strong>Weak:</strong> Worked on tasks assigned by senior developers.<br />
+        <strong>Stronger:</strong> Implemented 12+ small Spring Boot API changes from Jira tickets, including new request fields, validation rules, and error responses, each merged after code review.</p>
+        <p><strong>Weak:</strong> Fixed bugs in the application.<br />
+        <strong>Stronger:</strong> Traced and fixed a NullPointerException in the order-status flow using application logs, and added a JUnit test so the same case is covered in every build.</p>
+        <p><strong>Weak:</strong> Wrote SQL queries.<br />
+        <strong>Stronger:</strong> Replaced an N+1 lazy-loading pattern in a JPA listing endpoint with a fetch join, cutting the number of database queries per request from dozens to one.</p>
+        <p><strong>Weak:</strong> Did production support.<br />
+        <strong>Stronger:</strong> Handled L2 support tickets for a payments module: reproduced issues locally, wrote root-cause notes, and shipped fixes for the recurring ones.</p>
+        <p>Use real numbers only if you know them. "12+ tickets" is fine if you can check it in Jira. If you cannot measure something, describe the before and after instead.</p>
+
+        <h2>If your first year was mostly support, testing, or legacy code</h2>
+        <p>This is common, especially in large service companies, and it does not have to hold you back.</p>
+        <ul>
+          <li><strong>Support work is debugging experience.</strong> Write about reading stack traces, checking logs, reproducing issues, and writing fixes. That is exactly what backend teams need.</li>
+          <li><strong>Legacy code counts.</strong> A bullet about safely changing an old Servlet, JSP, or Struts module, with tests around it, shows care. Do not hide it.</li>
+          <li><strong>Close the gap with one solid project.</strong> If your job had no Spring Boot, build one small service yourself: REST endpoints, Spring Data JPA with a real database, validation, global exception handling, unit tests, and a Dockerfile. Put it on GitHub with a clear README. One finished project beats five tutorials.</li>
+        </ul>
+
+        <h2>What interviewers will ask from this resume</h2>
+        <p>At one year, interviews usually follow your resume closely. Be ready for:</p>
+        <ul>
+          <li>Core Java: OOP, the <code>equals</code>/<code>hashCode</code> contract, how a <code>HashMap</code> works, checked vs unchecked exceptions, Java 8 streams.</li>
+          <li>Spring Boot: what auto-configuration does, <code>@Component</code> vs <code>@Service</code> vs <code>@Repository</code>, constructor injection, what <code>@Transactional</code> actually does.</li>
+          <li>REST: HTTP methods, status codes such as 400, 404 and 409, and how you return errors.</li>
+          <li>SQL: joins, indexes, and the queries behind your own bullets.</li>
+          <li>Testing: what you mock with Mockito and why.</li>
+        </ul>
+        <p>If a word on your resume would make you nervous in this list, either learn it this week or remove it.</p>
+
+        <h2>Common mistakes at one year</h2>
+        <ul>
+          <li>Trying to sound senior: "architected", "led", "designed scalable microservices" when you implemented tickets.</li>
+          <li>Listing 25 technologies with no bullets that prove any of them.</li>
+          <li>Hiding support and debugging work, which is often your strongest evidence.</li>
+          <li>Sending the same resume to a Spring Boot product role and a testing role.</li>
+          <li>Writing what the team did instead of what you did.</li>
         </ul>
 
         <h2>How JavaJobFit helps</h2>
-        <p>JavaJobFit can help one-year developers convert small tasks into stronger bullets that still feel truthful and role-appropriate.</p>
-        <p>
-          The score is an ATS-style estimate, not a promise of recruiter response, interview selection, or job offer.
-          Use it as a fast editing guide before you apply.
-        </p>
+        <p>Paste your resume and one Java job description. JavaJobFit shows which skills from that job your resume does not mention, and suggests bullet rewrites that stay truthful for a one-year profile. The score is an estimate to guide your edits, not a promise of interviews.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
-
-        <h2>Where to place these keywords</h2>
-        <p>
-          Put the most important keywords in three places: a short summary, a grouped skills section, and
-          real achievement bullets. The summary helps a recruiter understand your direction quickly. The
-          skills section helps with scanning. The bullet section proves that the skill was actually used.
-          For example, Spring Boot in a skills list is useful, but Spring Boot inside a bullet about API
-          validation, JPA queries, testing, or production debugging is much stronger.
-        </p>
-
-        <h2>Quick editing checklist</h2>
-        <ul>
-          <li>Compare your resume with one job description, not ten jobs at once.</li>
-          <li>Add only skills you can explain with a project, ticket, internship, or work example.</li>
-          <li>Replace vague verbs like “worked on” with built, implemented, tested, optimized, documented, or supported.</li>
-          <li>Mention the backend object of the work: API, service, query, consumer, deployment, dashboard, or bug fix.</li>
-          <li>Keep the resume readable for humans; the goal is clear evidence, not a keyword wall.</li>
-        </ul>
 
         <h2>Related Java resume resources</h2>
         <ul>
               <li><a href="java-fresher-resume-format.html">Java Fresher Resume Format</a></li>
-              <li><a href="java-fresher-resume-checker.html">Java Fresher Resume Checker</a></li>
-              <li><a href="java-developer-resume-3-years-experience.html">Java Developer Resume for 3 Years Experience</a></li>
-              <li><a href="java-developer-resume-checker.html">Java Developer Resume Checker</a></li>
+              <li><a href="java-developer-resume-2-to-3-years-experience.html">Java Developer Resume for 2 to 3 Years Experience</a></li>
+              <li><a href="java-resume-skills-list.html">Java Resume Skills List</a></li>
+              <li><a href="rest-api-resume-bullet-examples.html">REST API Resume Bullet Examples</a></li>
         </ul>
-
-        <h2>Java resume FAQ</h2>
-        <p>
-          <strong>Should I use the same resume for every Java job?</strong> No. Keep one honest master resume,
-          but tailor the visible bullets and skills for each target role. A Spring Boot API job, a Kafka-heavy
-          platform job, and a fresher trainee job will not reward the same wording.
-        </p>
-        <p>
-          <strong>Should I include every keyword from the job description?</strong> Include only the ones you can
-          support with real work, internship, coursework, or project evidence. If you are still learning a skill,
-          mention it in a project context rather than presenting it as production expertise.
-        </p>
-        <p>
-          <strong>What is the fastest useful improvement?</strong> Rewrite one vague bullet into a specific backend
-          bullet. Name the Java/Spring tool, the API or data problem, the test or deployment practice, and the
-          result. One strong bullet is better than five generic lines.
-        </p>
 
         <h2>Privacy note</h2>
         <p>Raw resume text and job descriptions are not stored. Do not paste passwords, IDs, secrets, or highly sensitive personal data.</p>
@@ -175,5 +163,24 @@
         <a href="contact.html">Contact</a>
       </footer>
     </main>
+    <script>
+      (() => {
+        const params = new URLSearchParams(window.location.search);
+        const body = JSON.stringify({
+          eventName: "guide_page_viewed",
+          pagePath: window.location.pathname,
+          source: params.get("source") || "static_page",
+          utmSource: params.get("utm_source") || "",
+          utmMedium: params.get("utm_medium") || "",
+          utmCampaign: params.get("utm_campaign") || ""
+        });
+        const url = "https://java-job-fit.onrender.com/api/events";
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon(url, new Blob([body], { type: "application/json" }));
+        } else {
+          fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: true }).catch(() => {});
+        }
+      })();
+    </script>
   </body>
 </html>

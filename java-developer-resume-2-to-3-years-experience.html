@@ -78,10 +78,6 @@
         <p>Java developers moving from junior to mid-level roles, especially Spring Boot and backend candidates.</p>
 
         <h2>Important Java/backend keywords</h2>
-        <p>
-          Use keywords as evidence, not decoration. If a target job repeats a term and you have real experience
-          with it, place it in your summary, skills section, or project bullets where it makes sense.
-        </p>
         <ul>
               <li>Spring Boot</li>
               <li>REST APIs</li>
@@ -100,10 +96,6 @@
         <h2>Good vs bad resume bullet example</h2>
         <p><strong>Weak:</strong> Worked in Java project for client requirements.</p>
         <p><strong>Stronger:</strong> Delivered customer-profile API enhancements in Spring Boot, added JPA repository tests, fixed SQL performance issues, and supported releases through Docker-based QA checks.</p>
-        <p>
-          The stronger version names the technology, the backend behavior, and the result or engineering practice.
-          That is easier for an ATS to match and easier for an interviewer to discuss.
-        </p>
 
         <h2>Common mistakes</h2>
         <ul>
@@ -115,29 +107,7 @@
 
         <h2>How JavaJobFit helps</h2>
         <p>JavaJobFit helps 2-3 year Java developers find the missing words that separate junior task work from mid-level backend ownership.</p>
-        <p>
-          The score is an ATS-style estimate, not a promise of recruiter response, interview selection, or job offer.
-          Use it as a fast editing guide before you apply.
-        </p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
-
-        <h2>Where to place these keywords</h2>
-        <p>
-          Put the most important keywords in three places: a short summary, a grouped skills section, and
-          real achievement bullets. The summary helps a recruiter understand your direction quickly. The
-          skills section helps with scanning. The bullet section proves that the skill was actually used.
-          For example, Spring Boot in a skills list is useful, but Spring Boot inside a bullet about API
-          validation, JPA queries, testing, or production debugging is much stronger.
-        </p>
-
-        <h2>Quick editing checklist</h2>
-        <ul>
-          <li>Compare your resume with one job description, not ten jobs at once.</li>
-          <li>Add only skills you can explain with a project, ticket, internship, or work example.</li>
-          <li>Replace vague verbs like “worked on” with built, implemented, tested, optimized, documented, or supported.</li>
-          <li>Mention the backend object of the work: API, service, query, consumer, deployment, dashboard, or bug fix.</li>
-          <li>Keep the resume readable for humans; the goal is clear evidence, not a keyword wall.</li>
-        </ul>
 
         <h2>Related Java resume resources</h2>
         <ul>
@@ -146,23 +116,6 @@
               <li><a href="spring-boot-developer-resume.html">Spring Boot Developer Resume</a></li>
               <li><a href="backend-developer-resume-optimizer.html">Backend Developer Resume Optimizer</a></li>
         </ul>
-
-        <h2>Java resume FAQ</h2>
-        <p>
-          <strong>Should I use the same resume for every Java job?</strong> No. Keep one honest master resume,
-          but tailor the visible bullets and skills for each target role. A Spring Boot API job, a Kafka-heavy
-          platform job, and a fresher trainee job will not reward the same wording.
-        </p>
-        <p>
-          <strong>Should I include every keyword from the job description?</strong> Include only the ones you can
-          support with real work, internship, coursework, or project evidence. If you are still learning a skill,
-          mention it in a project context rather than presenting it as production expertise.
-        </p>
-        <p>
-          <strong>What is the fastest useful improvement?</strong> Rewrite one vague bullet into a specific backend
-          bullet. Name the Java/Spring tool, the API or data problem, the test or deployment practice, and the
-          result. One strong bullet is better than five generic lines.
-        </p>
 
         <h2>Privacy note</h2>
         <p>Raw resume text and job descriptions are not stored. Do not paste passwords, IDs, secrets, or highly sensitive personal data.</p>
@@ -175,5 +128,24 @@
         <a href="contact.html">Contact</a>
       </footer>
     </main>
+    <script>
+      (() => {
+        const params = new URLSearchParams(window.location.search);
+        const body = JSON.stringify({
+          eventName: "guide_page_viewed",
+          pagePath: window.location.pathname,
+          source: params.get("source") || "static_page",
+          utmSource: params.get("utm_source") || "",
+          utmMedium: params.get("utm_medium") || "",
+          utmCampaign: params.get("utm_campaign") || ""
+        });
+        const url = "https://java-job-fit.onrender.com/api/events";
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon(url, new Blob([body], { type: "application/json" }));
+        } else {
+          fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: true }).catch(() => {});
+        }
+      })();
+    </script>
   </body>
 </html>

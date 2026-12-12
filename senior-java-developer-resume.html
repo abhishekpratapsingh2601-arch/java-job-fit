@@ -70,99 +70,73 @@
     <main class="legal-page">
       <article class="legal-card seo-resource-card">
         <p class="eyebrow">JavaJobFit Resource</p>
-        <h1>Senior Java Developer Resume</h1>
-        <p>A senior Java resume must show scope. Recruiters expect more than feature delivery: architecture choices, code quality, mentoring, incident handling, performance work, and business impact. The resume should make it obvious where you owned decisions and improved systems.</p>
+        <h1>Senior Java Developer Resume: What Senior Roles Look For</h1>
+        <p>A senior Java resume is judged on scope, not on the number of technologies. Read any senior Java developer job description and the same themes repeat: own a service end to end, make design decisions, keep production healthy, and help other engineers get better. Your resume needs evidence for each of those, in your own projects and systems.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Who this page is for</h2>
-        <p>Senior Java developers, lead backend engineers, and experienced Spring Boot developers applying to senior, staff-track, or technical lead roles.</p>
+        <p>Java developers with roughly 5 or more years of experience applying for senior, lead, or staff-track backend roles, and mid-level developers deciding what to add before they apply up a level.</p>
 
-        <h2>Important Java/backend keywords</h2>
-        <p>
-          Use keywords as evidence, not decoration. If a target job repeats a term and you have real experience
-          with it, place it in your summary, skills section, or project bullets where it makes sense.
-        </p>
+        <h2>What a senior Java job description is really asking for</h2>
+        <p>Senior job descriptions usually translate into four questions. Your bullets should answer them:</p>
         <ul>
-              <li>Architecture</li>
-              <li>System design</li>
-              <li>Microservices</li>
-              <li>Spring Boot</li>
-              <li>Performance tuning</li>
-              <li>Cloud deployment</li>
-              <li>Kafka</li>
-              <li>Observability</li>
-              <li>Incident response</li>
-              <li>Mentoring</li>
-              <li>Code reviews</li>
-              <li>Technical leadership</li>
+          <li><strong>Ownership:</strong> which service, module or system were you responsible for, and what changed because of you?</li>
+          <li><strong>Design:</strong> what technical decisions did you make, and what trade-offs did you weigh? For example, synchronous REST versus Kafka events, or one database versus splitting by service.</li>
+          <li><strong>Production:</strong> how did you keep it running? Incidents, monitoring, performance work, safe rollouts.</li>
+          <li><strong>People:</strong> code reviews, mentoring, onboarding, writing design documents, working with product and QA.</li>
         </ul>
 
-        <h2>Good vs bad resume bullet example</h2>
-        <p><strong>Weak:</strong> Worked as senior developer and guided team members.</p>
-        <p><strong>Stronger:</strong> Led migration of a monolith workflow to Spring Boot microservices, introduced API contracts and observability dashboards, mentored 4 engineers, and reduced incident triage time by 35%.</p>
-        <p>
-          The stronger version names the technology, the backend behavior, and the result or engineering practice.
-          That is easier for an ATS to match and easier for an interviewer to discuss.
-        </p>
-
-        <h2>Common mistakes</h2>
+        <h2>Keywords senior Java roles commonly use</h2>
         <ul>
-              <li>Sounding like a mid-level feature developer.</li>
-              <li>Not showing ownership of architecture or reliability.</li>
-              <li>Claiming leadership without examples.</li>
-              <li>Leaving out mentoring, reviews, or operational responsibility.</li>
+          <li>System design, microservices, domain boundaries, API contracts</li>
+          <li>Kafka or other event-driven messaging, idempotency, retries, dead-letter queues</li>
+          <li>Performance tuning: JVM, garbage collection, connection pools, SQL query plans, caching with Redis</li>
+          <li>Resilience: circuit breakers, timeouts, rate limiting</li>
+          <li>Observability: logging, metrics, tracing, alerting, on-call</li>
+          <li>Cloud and deployment: AWS, Azure or GCP, Docker, Kubernetes, CI/CD</li>
+          <li>Code reviews, mentoring, technical leadership, design documents</li>
+        </ul>
+        <p>Only include the ones you can discuss in depth. At senior level, interviewers go deep on fewer topics.</p>
+
+        <h2>Bullets that show senior scope</h2>
+        <p><strong>Weak:</strong> Worked as a senior developer and guided team members.<br />
+        <strong>Stronger:</strong> Owned the order-processing service (Spring Boot, Kafka, PostgreSQL): designed the move from a nightly batch job to event-driven processing, so orders reach the warehouse in minutes instead of the next morning.</p>
+        <p><strong>Weak:</strong> Responsible for performance improvements.<br />
+        <strong>Stronger:</strong> Diagnosed slow checkout responses using thread dumps and SQL query plans; fixed connection-pool exhaustion and added a covering index, bringing p95 latency back under the 300 ms target.</p>
+        <p><strong>Weak:</strong> Handled production issues.<br />
+        <strong>Stronger:</strong> Led incident response for a duplicate-payment bug: added idempotency keys to the payment API, wrote the post-incident review, and set up an alert that catches the same pattern early.</p>
+        <p><strong>Weak:</strong> Mentored juniors.<br />
+        <strong>Stronger:</strong> Mentored 3 developers through their first production releases; introduced a code-review checklist covering transactions, error handling and tests that the team still uses.</p>
+        <p>Notice the pattern: a system you owned, a decision you made, and a result someone else cares about. Use real numbers when you have them. If you do not, describe the before and after.</p>
+
+        <h2>Structure for a senior resume</h2>
+        <ul>
+          <li><strong>Two pages is fine</strong> at this level, as long as the first page carries your strongest and most recent work.</li>
+          <li><strong>Summary:</strong> years of experience, the kind of systems you own (payments, logistics, high-traffic APIs), and two or three strengths. For example: "Senior Java engineer with 8 years in Spring Boot microservices for payments; focus on reliability, Kafka-based integrations and mentoring."</li>
+          <li><strong>Recent roles get the most bullets</strong>, around four to six. Roles older than about eight years can shrink to one or two lines.</li>
+          <li><strong>Drop beginner material:</strong> college projects, certificates from your first year, and basic tools everyone at your level already knows.</li>
+        </ul>
+
+        <h2>Common mistakes on senior Java resumes</h2>
+        <ul>
+          <li>Reading like a long list of features delivered, with no ownership or decisions.</li>
+          <li>"Led" or "architected" with no detail on what was led or why it mattered.</li>
+          <li>No production story at all: no incidents, monitoring, or performance work.</li>
+          <li>Ten years of every technology ever used, with the current stack buried.</li>
+          <li>Leaving out mentoring and reviews because they feel too ordinary to mention. For senior roles, they are part of the job.</li>
         </ul>
 
         <h2>How JavaJobFit helps</h2>
-        <p>JavaJobFit helps senior candidates compare their resume to a specific role and find missing leadership, architecture, and production keywords while keeping the claims honest.</p>
-        <p>
-          The score is an ATS-style estimate, not a promise of recruiter response, interview selection, or job offer.
-          Use it as a fast editing guide before you apply.
-        </p>
+        <p>Paste your resume and the senior job description you are targeting. JavaJobFit shows which leadership, architecture and production keywords the job asks for that your resume does not mention yet, so you can add truthful evidence where it is missing. The score is a guide for editing, not a promise of interviews.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
-
-        <h2>Where to place these keywords</h2>
-        <p>
-          Put the most important keywords in three places: a short summary, a grouped skills section, and
-          real achievement bullets. The summary helps a recruiter understand your direction quickly. The
-          skills section helps with scanning. The bullet section proves that the skill was actually used.
-          For example, Spring Boot in a skills list is useful, but Spring Boot inside a bullet about API
-          validation, JPA queries, testing, or production debugging is much stronger.
-        </p>
-
-        <h2>Quick editing checklist</h2>
-        <ul>
-          <li>Compare your resume with one job description, not ten jobs at once.</li>
-          <li>Add only skills you can explain with a project, ticket, internship, or work example.</li>
-          <li>Replace vague verbs like “worked on” with built, implemented, tested, optimized, documented, or supported.</li>
-          <li>Mention the backend object of the work: API, service, query, consumer, deployment, dashboard, or bug fix.</li>
-          <li>Keep the resume readable for humans; the goal is clear evidence, not a keyword wall.</li>
-        </ul>
 
         <h2>Related Java resume resources</h2>
         <ul>
               <li><a href="microservices-java-resume-keywords.html">Microservices Java Resume Keywords</a></li>
               <li><a href="kafka-resume-keywords-java-developer.html">Kafka Resume Keywords for Java Developers</a></li>
               <li><a href="java-developer-resume-for-remote-jobs.html">Java Developer Resume for Remote Jobs</a></li>
-              <li><a href="backend-developer-resume-optimizer.html">Backend Developer Resume Optimizer</a></li>
+              <li><a href="java-interview-questions-from-job-description.html">Java Interview Questions from a Job Description</a></li>
         </ul>
-
-        <h2>Java resume FAQ</h2>
-        <p>
-          <strong>Should I use the same resume for every Java job?</strong> No. Keep one honest master resume,
-          but tailor the visible bullets and skills for each target role. A Spring Boot API job, a Kafka-heavy
-          platform job, and a fresher trainee job will not reward the same wording.
-        </p>
-        <p>
-          <strong>Should I include every keyword from the job description?</strong> Include only the ones you can
-          support with real work, internship, coursework, or project evidence. If you are still learning a skill,
-          mention it in a project context rather than presenting it as production expertise.
-        </p>
-        <p>
-          <strong>What is the fastest useful improvement?</strong> Rewrite one vague bullet into a specific backend
-          bullet. Name the Java/Spring tool, the API or data problem, the test or deployment practice, and the
-          result. One strong bullet is better than five generic lines.
-        </p>
 
         <h2>Privacy note</h2>
         <p>Raw resume text and job descriptions are not stored. Do not paste passwords, IDs, secrets, or highly sensitive personal data.</p>
@@ -175,5 +149,24 @@
         <a href="contact.html">Contact</a>
       </footer>
     </main>
+    <script>
+      (() => {
+        const params = new URLSearchParams(window.location.search);
+        const body = JSON.stringify({
+          eventName: "guide_page_viewed",
+          pagePath: window.location.pathname,
+          source: params.get("source") || "static_page",
+          utmSource: params.get("utm_source") || "",
+          utmMedium: params.get("utm_medium") || "",
+          utmCampaign: params.get("utm_campaign") || ""
+        });
+        const url = "https://java-job-fit.onrender.com/api/events";
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon(url, new Blob([body], { type: "application/json" }));
+        } else {
+          fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: true }).catch(() => {});
+        }
+      })();
+    </script>
   </body>
 </html>
