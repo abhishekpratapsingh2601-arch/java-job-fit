@@ -70,50 +70,92 @@
     <main class="legal-page">
       <article class="legal-card seo-resource-card">
         <p class="eyebrow">JavaJobFit Resource</p>
-        <h1>Java Interview Questions from Job Description</h1>
-        <p>The best Java interview prep starts from the job description, not a random list of 200 questions. If the job asks for Spring Security, Kafka, or JPA performance, those topics deserve more time than generic theory. JavaJobFit turns a job description into targeted resume fixes and interview questions.</p>
+        <h1>Java Interview Questions from a Job Description</h1>
+        <p>Lists of "200 Java interview questions" treat every job the same. Real interviews do not. A team hiring for Kafka-based payment services will ask very different questions from a team maintaining a Spring MVC admin portal. The fastest way to prepare is to read the job description the way an interviewer wrote it, and turn each requirement into the questions it implies.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Who this page is for</h2>
-        <p>Java developers who already have a target job post and want focused preparation for screening, technical rounds, or manager discussions.</p>
+        <p>Java developers who have a specific job description and an interview coming up, and want to spend their preparation time on the topics that job actually needs.</p>
 
-        <h2>Important Java/backend keywords</h2>
+        <h2>A 4-step method</h2>
+        <ol>
+          <li><strong>Split the job description into must-haves and nice-to-haves.</strong> "Required", "must have" and anything repeated twice are must-haves. "Good to have", "plus" and "exposure to" are nice-to-haves.</li>
+          <li><strong>Turn each must-have into question areas</strong> using the lists below.</li>
+          <li><strong>Mark the gaps</strong> between the job and your resume. Interviewers usually probe the skills you list most and the requirements you do not mention.</li>
+          <li><strong>Prepare one real story per must-have:</strong> a feature, bug or decision from your own work that shows the skill.</li>
+        </ol>
+
+        <h2>A worked example</h2>
+        <p>Suppose the job description says:</p>
+        <p><em>"3+ years of Java and Spring Boot. Build REST APIs and event-driven services with Kafka. Strong SQL and JPA/Hibernate. Experience with Docker and CI/CD. Good to have: AWS, Redis."</em></p>
+        <p>Must-haves: Java, Spring Boot, REST, Kafka, SQL, JPA/Hibernate, Docker, CI/CD. Nice-to-haves: AWS, Redis. Kafka and JPA will probably get the deepest questions, because they are named specifically and are easy to go wrong with. Here is what each requirement turns into.</p>
+
+        <h2>Questions by requirement</h2>
+        <p><strong>Core Java</strong></p>
         <ul>
-              <li>Core Java</li>
-              <li>Spring Boot</li>
-              <li>REST API</li>
-              <li>Hibernate/JPA</li>
-              <li>SQL joins</li>
-              <li>Transactions</li>
-              <li>JUnit</li>
-              <li>Mockito</li>
-              <li>Microservices</li>
-              <li>Kafka</li>
-              <li>System design</li>
-              <li>Debugging</li>
+          <li>How does <code>HashMap</code> work internally, and what changed in Java 8 when buckets get large?</li>
+          <li>Why must <code>equals</code> and <code>hashCode</code> be overridden together?</li>
+          <li>What is the difference between <code>synchronized</code>, <code>ReentrantLock</code> and <code>ConcurrentHashMap</code>?</li>
+          <li>When would you use <code>CompletableFuture</code>?</li>
+        </ul>
+        <p><strong>Spring Boot</strong></p>
+        <ul>
+          <li>What does auto-configuration do, and how would you override a default bean?</li>
+          <li>Why might <code>@Transactional</code> not take effect on a method?</li>
+          <li>How do profiles and externalised configuration work across environments?</li>
+          <li>How do you handle exceptions globally and return consistent error responses?</li>
+        </ul>
+        <p><strong>REST APIs</strong></p>
+        <ul>
+          <li>Which status codes would you return for validation errors, missing resources and conflicts?</li>
+          <li>What makes an endpoint idempotent, and why does it matter for PUT and for payment callbacks?</li>
+          <li>How would you version and paginate an API?</li>
+        </ul>
+        <p><strong>Kafka</strong></p>
+        <ul>
+          <li>How do partitions and consumer groups decide which consumer reads which message?</li>
+          <li>What is the difference between at-least-once and exactly-once delivery, and how do you handle duplicate messages?</li>
+          <li>What do you do with a message that keeps failing? Retries and dead-letter topics.</li>
+          <li>How is message ordering guaranteed, and when is it not?</li>
+        </ul>
+        <p><strong>SQL and JPA/Hibernate</strong></p>
+        <ul>
+          <li>What is the N+1 problem and how do you fix it?</li>
+          <li>Lazy versus eager loading: what goes wrong with each?</li>
+          <li>How do you find out why a query is slow, and when does an index not help?</li>
+          <li>Optimistic versus pessimistic locking: when would you use each?</li>
+        </ul>
+        <p><strong>Docker and CI/CD</strong></p>
+        <ul>
+          <li>Walk through a Dockerfile for a Spring Boot application. How do you keep the image small?</li>
+          <li>What runs in your pipeline before a deploy, and what blocks a release?</li>
+        </ul>
+        <p><strong>Nice-to-haves (prepare basics only)</strong></p>
+        <ul>
+          <li>AWS: which services you have used and why, such as EC2, RDS and S3.</li>
+          <li>Redis: what you would cache, and how you would keep the cache from going stale.</li>
         </ul>
 
-        <h2>Good vs bad resume bullet example</h2>
-        <p><strong>Weak:</strong> Prepared Java questions from random YouTube playlists.</p>
-        <p><strong>Stronger:</strong> Prepared Spring Boot validation, JPA transaction behavior, SQL query tuning, Kafka retry handling, and REST error response questions because those topics appeared in the target job description.</p>
+        <h2>Questions they will ask about your own resume</h2>
+        <p>Expect at least one deep-dive on your own work. For each project on your resume, be ready to explain the architecture in two minutes, one hard bug you fixed, one decision you would make differently now, and how you tested it. Anything listed on your resume is fair game, so remove skills you cannot discuss.</p>
 
-        <h2>Common mistakes</h2>
+        <h2>Common preparation mistakes</h2>
         <ul>
-              <li>Preparing only Java theory when the role is Spring Boot-heavy.</li>
-              <li>Ignoring the resume gaps the interviewer is likely to probe.</li>
-              <li>Memorizing answers without examples from your own projects.</li>
-              <li>Skipping testing and debugging questions.</li>
+          <li>Spending a week on Java theory for a role that is mostly Spring Boot and Kafka.</li>
+          <li>Memorising definitions without an example from your own work.</li>
+          <li>Ignoring the gaps between your resume and the job description.</li>
+          <li>Skipping debugging and testing questions, which many teams use to separate candidates.</li>
         </ul>
 
         <h2>How JavaJobFit helps</h2>
-        <p>The scan produces a small set of Java interview questions based on your resume/JD match, so you can focus on the gaps before applying or replying to a recruiter.</p>
+        <p>Paste your resume and the job description. JavaJobFit compares them, lists the required skills your resume does not show, and generates Java interview questions focused on that job, so you know where to spend your preparation time.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Related Java resume resources</h2>
         <ul>
-              <li><a href="java-developer-resume-checker.html">Java Developer Resume Checker</a></li>
               <li><a href="spring-boot-resume-keywords.html">Spring Boot Resume Keywords</a></li>
-              <li><a href="microservices-java-resume-keywords.html">Microservices Java Resume Keywords</a></li>
+              <li><a href="kafka-resume-keywords-java-developer.html">Kafka Resume Keywords for Java Developers</a></li>
+              <li><a href="java-developer-resume-2-to-3-years-experience.html">Java Developer Resume for 2-3 Years Experience</a></li>
               <li><a href="how-ats-resume-score-works.html">How the ATS Resume Score Works</a></li>
         </ul>
 

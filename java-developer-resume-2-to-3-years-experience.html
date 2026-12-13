@@ -71,50 +71,83 @@
       <article class="legal-card seo-resource-card">
         <p class="eyebrow">JavaJobFit Resource</p>
         <h1>Java Developer Resume for 2-3 Years Experience</h1>
-        <p>At 2-3 years, your resume should show you can deliver backend work with less hand-holding. You may not be senior yet, but you should have examples of feature ownership, API changes, data fixes, tests, and production debugging.</p>
+        <p>Two to three years is when most Java developers make their first real job switch, and it is the point where your resume has to change shape. A junior resume says "I completed tasks". A mid-level resume says "I owned a piece of the system and made it better". Hiring managers at this level are asking whether you can take a feature from requirement to production with only light review.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Who this page is for</h2>
-        <p>Java developers moving from junior to mid-level roles, especially Spring Boot and backend candidates.</p>
+        <p>Java developers with roughly 2 to 3 years of experience who are applying for mid-level backend roles, moving from a services company to a product company, or switching from support-heavy work to development.</p>
 
-        <h2>Important Java/backend keywords</h2>
+        <h2>What should change from your first-year resume</h2>
         <ul>
-              <li>Spring Boot</li>
-              <li>REST APIs</li>
-              <li>Feature ownership</li>
-              <li>SQL</li>
-              <li>JPA/Hibernate</li>
-              <li>JUnit</li>
-              <li>Mockito</li>
-              <li>Docker</li>
-              <li>Git</li>
-              <li>Code reviews</li>
-              <li>CI/CD</li>
-              <li>Production support</li>
+          <li><strong>Remove college projects.</strong> Your work experience now carries the resume. Keep one personal project only if it shows something your job does not, such as Kafka or Kubernetes.</li>
+          <li><strong>Shrink education</strong> to one line: degree, college, year. Marks and percentages can go unless a job asks for them.</li>
+          <li><strong>Replace "worked on" with ownership.</strong> Name the module, service or flow you were responsible for.</li>
+          <li><strong>Add production evidence.</strong> Releases you shipped, incidents you fixed, performance you improved.</li>
+          <li><strong>Stay at one page</strong> if you can. Two pages at this level usually means repetition.</li>
         </ul>
 
-        <h2>Good vs bad resume bullet example</h2>
-        <p><strong>Weak:</strong> Worked in Java project for client requirements.</p>
-        <p><strong>Stronger:</strong> Delivered customer-profile API enhancements in Spring Boot, added JPA repository tests, fixed SQL performance issues, and supported releases through Docker-based QA checks.</p>
-
-        <h2>Common mistakes</h2>
+        <h2>How to show ownership when you worked on a big client project</h2>
+        <p>Many developers at this stage worked on one large client application in a team of twenty, and feel they have nothing individual to show. You almost always do. Ask yourself:</p>
         <ul>
-              <li>Looking too similar to a fresher resume.</li>
-              <li>Not showing ownership of complete tasks.</li>
-              <li>Leaving testing and deployment out.</li>
-              <li>Using project names without explaining technical contribution.</li>
+          <li>Which screens, APIs or batch jobs would the team send to you first if they broke?</li>
+          <li>Which feature did you build from the requirement document onward?</li>
+          <li>What did you fix that kept coming back before you fixed it?</li>
+          <li>Which part of the code do newer teammates ask you about?</li>
+        </ul>
+        <p>Each answer is a bullet. Describe the business flow ("claims submission", "loan eligibility check", "order returns") instead of the client name, which recruiters usually do not recognise and which you may not be allowed to share anyway.</p>
+
+        <h2>Bullet examples for the junior-to-mid jump</h2>
+        <p><strong>Junior style:</strong> Developed REST APIs using Spring Boot.<br />
+        <strong>Mid-level style:</strong> Owned the returns module of an order-management system: designed the Spring Boot APIs for return requests and refunds, wrote the JPA mappings, and handled its production issues after go-live.</p>
+        <p><strong>Junior style:</strong> Worked on database queries.<br />
+        <strong>Mid-level style:</strong> Found the slow query behind a timing-out search screen using the execution plan, added a composite index and pagination, and brought the response time back within the agreed limit.</p>
+        <p><strong>Junior style:</strong> Wrote unit tests.<br />
+        <strong>Mid-level style:</strong> Added JUnit and Mockito tests around the pricing rules before refactoring them, so a risky change shipped without regressions.</p>
+        <p><strong>Junior style:</strong> Part of the deployment team.<br />
+        <strong>Mid-level style:</strong> Moved our service build to a Jenkins pipeline with automated tests and Docker images, replacing a manual release checklist.</p>
+        <p>Add numbers only when you can stand behind them: response times, number of releases, defects closed. If you cannot measure it, the before-and-after description is enough.</p>
+
+        <h2>Skills recruiters expect at 2-3 years</h2>
+        <p>On top of Core Java, Spring Boot, a SQL database and JUnit, mid-level job descriptions commonly add some of these. List only the ones you have used:</p>
+        <ul>
+          <li>Spring Security or JWT-based authentication</li>
+          <li>Kafka or RabbitMQ for asynchronous work</li>
+          <li>Redis caching</li>
+          <li>Docker, plus a CI/CD tool such as Jenkins or GitHub Actions</li>
+          <li>One cloud platform: AWS, Azure or GCP</li>
+          <li>Logging and monitoring tools you used during incidents</li>
+          <li>Design patterns you have applied in real code, such as Strategy or Builder</li>
+        </ul>
+
+        <h2>What interviews at this level focus on</h2>
+        <p>Interviews move from definitions to reasoning. Expect questions like "why did you use this", "what happens when", and "how would you fix":</p>
+        <ul>
+          <li>Spring internals: bean lifecycle, proxies, why <code>@Transactional</code> does not work on a private method or a call from the same class.</li>
+          <li>JPA behaviour: lazy loading, the N+1 problem, dirty checking, optimistic locking.</li>
+          <li>Concurrency basics: thread pools, <code>ConcurrentHashMap</code>, race conditions you have seen.</li>
+          <li>Low-level design: design a parking lot, a rate limiter, or a notification service with clean classes.</li>
+          <li>Debugging stories from your own resume: be ready to walk through one incident end to end.</li>
+        </ul>
+
+        <h2>Common mistakes at 2-3 years</h2>
+        <ul>
+          <li>A resume that still reads like a fresher's, led by college projects and a long skills list.</li>
+          <li>Bullets that describe the client project instead of your part in it.</li>
+          <li>Claiming "microservices architecture" when you changed one service.</li>
+          <li>No testing, deployment or production work anywhere on the page.</li>
+          <li>Applying to senior roles with a junior resume, or junior roles with an inflated one. Aim at the level you can defend in an interview.</li>
         </ul>
 
         <h2>How JavaJobFit helps</h2>
-        <p>JavaJobFit helps 2-3 year Java developers find the missing words that separate junior task work from mid-level backend ownership.</p>
+        <p>Paste your resume and a mid-level Java job description. JavaJobFit shows which Spring Boot, data, testing and deployment skills the job asks for that your resume does not mention, and rewrites bullets so they show ownership without overstating it. The score is a guide for editing, not a promise of interviews.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Related Java resume resources</h2>
         <ul>
               <li><a href="java-developer-resume-1-year-experience.html">Java Developer Resume for 1 Year Experience</a></li>
               <li><a href="java-developer-resume-3-years-experience.html">Java Developer Resume for 3 Years Experience</a></li>
-              <li><a href="spring-boot-developer-resume.html">Spring Boot Developer Resume</a></li>
-              <li><a href="backend-developer-resume-optimizer.html">Backend Developer Resume Optimizer</a></li>
+              <li><a href="spring-boot-resume-keywords.html">Spring Boot Resume Keywords</a></li>
+              <li><a href="java-interview-questions-from-job-description.html">Java Interview Questions from a Job Description</a></li>
         </ul>
 
         <h2>Privacy note</h2>
