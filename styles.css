@@ -970,6 +970,37 @@ li {
   text-decoration: none !important;
 }
 
+.comparison-table-wrap {
+  overflow-x: auto;
+  margin: 12px 0 18px;
+}
+
+.comparison-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.comparison-table thead th {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.comparison-table tbody th {
+  background: var(--panel-warm);
+  font-weight: 700;
+}
+
 .modal-backdrop {
   position: fixed;
   inset: 0;
