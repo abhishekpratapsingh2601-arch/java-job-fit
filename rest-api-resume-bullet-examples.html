@@ -70,51 +70,81 @@
     <main class="legal-page">
       <article class="legal-card seo-resource-card">
         <p class="eyebrow">JavaJobFit Resource</p>
-        <h1>REST API Resume Bullet Examples</h1>
-        <p>REST API work is central to Java backend hiring, but many resumes make it sound routine. A better bullet explains what endpoint you built, how it handled validation and errors, what data it changed, and how you tested or documented it.</p>
+        <h1>REST API Resume Bullet Examples for Java Developers</h1>
+        <p>"Developed REST APIs" is on almost every Java resume, which is exactly why it does not help yours. The bullets below show the same kind of work written with specifics: what the API did, which engineering problem you solved, and what changed as a result. They are grouped by the type of API work, so you can pick the ones that match what you have actually done and adapt them.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Who this page is for</h2>
-        <p>Java developers who have built APIs in Spring Boot, Spring MVC, or similar backend frameworks and want stronger resume bullets.</p>
+        <p>Java and Spring Boot developers at any level who build or maintain REST APIs and want stronger, more specific resume bullets.</p>
 
-        <h2>Important Java/backend keywords</h2>
+        <h2>A simple formula</h2>
+        <p><strong>Action + the API and its purpose + the technical detail + the result.</strong></p>
+        <p>Example: <em>Built</em> (action) <em>the Spring Boot refund API for the support dashboard</em> (API and purpose) <em>with request validation and idempotency keys</em> (technical detail), <em>stopping duplicate refunds from double-clicks</em> (result).</p>
+
+        <h2>Designing and building APIs</h2>
         <ul>
-              <li>REST API</li>
-              <li>HTTP methods</li>
-              <li>DTOs</li>
-              <li>Validation</li>
-              <li>Error handling</li>
-              <li>Pagination</li>
-              <li>Filtering</li>
-              <li>OpenAPI</li>
-              <li>Integration tests</li>
-              <li>Authentication</li>
-              <li>Rate limiting</li>
-              <li>Idempotency</li>
+          <li>Designed REST endpoints for the appointment-booking service, with resource-based URLs, correct status codes, and pagination for list endpoints.</li>
+          <li>Built the customer-profile API in Spring Boot, used by the web app, the mobile app and two internal services.</li>
+          <li>Introduced versioned endpoints (<code>/v2</code>) so a breaking change to the order response did not affect existing mobile app releases.</li>
         </ul>
 
-        <h2>Good vs bad resume bullet example</h2>
-        <p><strong>Weak:</strong> Created REST APIs for application modules.</p>
-        <p><strong>Stronger:</strong> Designed REST APIs for invoice workflows with DTO validation, consistent error responses, pagination, OpenAPI documentation, and integration tests for authorization edge cases.</p>
+        <h2>Validation and error handling</h2>
+        <ul>
+          <li>Added Bean Validation to all request DTOs and a <code>@ControllerAdvice</code> handler returning one consistent error format, reducing support questions from frontend teams.</li>
+          <li>Replaced generic 500 errors with specific 400, 404 and 409 responses and clear messages, making client-side errors much easier to diagnose.</li>
+        </ul>
+
+        <h2>Security</h2>
+        <ul>
+          <li>Secured admin endpoints with Spring Security and JWT, with role-based access checks covered by MockMvc tests.</li>
+          <li>Added rate limiting to the public login and OTP endpoints to stop repeated automated attempts.</li>
+        </ul>
+
+        <h2>Performance and reliability</h2>
+        <ul>
+          <li>Cached product-catalogue responses in Redis with expiry on updates, cutting repeated database reads on the busiest endpoint.</li>
+          <li>Made the payment-status API idempotent using request IDs, so client retries after timeouts no longer created duplicate records.</li>
+          <li>Moved report generation from a slow synchronous endpoint to an asynchronous job with a status endpoint, ending request timeouts.</li>
+        </ul>
+
+        <h2>Integrating with other APIs</h2>
+        <ul>
+          <li>Integrated a third-party shipping API with WebClient, adding timeouts, retries with backoff, and a fallback when the provider is unavailable.</li>
+          <li>Wrote an anti-corruption layer that maps the legacy SOAP billing service into clean REST responses for new clients.</li>
+        </ul>
+
+        <h2>Documentation and testing</h2>
+        <ul>
+          <li>Published OpenAPI (Swagger) documentation generated from code, so frontend teams could build against the API before it was finished.</li>
+          <li>Added contract and integration tests with MockMvc and Testcontainers covering the main success and failure paths of the orders API.</li>
+        </ul>
+
+        <h2>Adjusting bullets to your level</h2>
+        <ul>
+          <li><strong>Fresher or project work:</strong> focus on design, validation, error handling and tests. Name it as a project.</li>
+          <li><strong>2-4 years:</strong> add integration, security, caching and production fixes.</li>
+          <li><strong>Senior:</strong> emphasise API design decisions, versioning strategy, standards you set for other teams, and reliability under load.</li>
+        </ul>
 
         <h2>Common mistakes</h2>
         <ul>
-              <li>Not saying what the API actually did.</li>
-              <li>Skipping HTTP status codes and error responses.</li>
-              <li>Forgetting pagination or filtering when APIs return lists.</li>
-              <li>Leaving out tests and documentation.</li>
+          <li>Five bullets that all start with "Developed REST APIs for...".</li>
+          <li>Naming the endpoint but not its purpose or users.</li>
+          <li>Listing CRUD operations as if they were achievements.</li>
+          <li>Leaving out validation, error handling and tests, which is what makes an API production-ready.</li>
+          <li>Copying these bullets word for word. Use them as patterns and fill them with your real work.</li>
         </ul>
 
         <h2>How JavaJobFit helps</h2>
-        <p>JavaJobFit turns target job requirements into bullet upgrade suggestions, so your API work sounds specific without becoming inflated.</p>
+        <p>Paste your resume and a job description. JavaJobFit shows which API-related skills the job wants that your resume does not mention, such as OpenAPI, Spring Security or pagination, and rewrites your bullets around them truthfully.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Related Java resume resources</h2>
         <ul>
-              <li><a href="spring-boot-developer-resume.html">Spring Boot Developer Resume</a></li>
               <li><a href="spring-boot-resume-keywords.html">Spring Boot Resume Keywords</a></li>
-              <li><a href="hibernate-jpa-resume-keywords.html">Hibernate JPA Resume Keywords</a></li>
-              <li><a href="java-developer-resume-checker.html">Java Developer Resume Checker</a></li>
+              <li><a href="hibernate-jpa-resume-keywords.html">Hibernate and JPA Resume Keywords</a></li>
+              <li><a href="java-fresher-resume-format.html">Java Fresher Resume Format</a></li>
+              <li><a href="microservices-java-resume-keywords.html">Microservices Java Resume Keywords</a></li>
         </ul>
 
         <h2>Privacy note</h2>

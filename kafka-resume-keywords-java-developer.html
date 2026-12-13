@@ -71,50 +71,76 @@
       <article class="legal-card seo-resource-card">
         <p class="eyebrow">JavaJobFit Resource</p>
         <h1>Kafka Resume Keywords for Java Developers</h1>
-        <p>Kafka can make a Java resume stand out, but only when it is described clearly. Recruiters and interviewers look for producers, consumers, topics, retries, idempotency, event schemas, and debugging experience. “Kafka” alone does not prove much.</p>
+        <p>Kafka appears in a large share of Java backend job descriptions, and "Kafka" on its own tells a recruiter very little. Did you write a consumer that someone else set up, design topics and partitioning, or keep a cluster running in production? The keywords you choose should show which, so you are interviewed at the right depth.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Who this page is for</h2>
-        <p>Java developers applying for event-driven backend, fintech, logistics, SaaS, platform, or microservices roles that mention Kafka or messaging.</p>
+        <p>Java and Spring Boot developers who have used Kafka at work or in projects, and developers deciding how to describe RabbitMQ or other messaging experience for a Kafka role.</p>
 
-        <h2>Important Java/backend keywords</h2>
+        <h2>Find your Kafka level first</h2>
         <ul>
-              <li>Apache Kafka</li>
-              <li>Producer</li>
-              <li>Consumer</li>
-              <li>Topic</li>
-              <li>Partition</li>
-              <li>Consumer group</li>
-              <li>Retry</li>
-              <li>Dead-letter queue</li>
-              <li>Idempotency</li>
-              <li>Event schema</li>
-              <li>Spring Kafka</li>
-              <li>Monitoring</li>
+          <li><strong>Consumer or producer developer:</strong> you wrote code that sends or reads messages on existing topics.</li>
+          <li><strong>Event design:</strong> you decided topics, keys, message formats and how services react to events.</li>
+          <li><strong>Reliability:</strong> you handled retries, duplicates, ordering, dead-letter topics and consumer lag.</li>
+          <li><strong>Operations:</strong> you configured or ran clusters, tuned throughput, or managed schema and topic changes.</li>
+        </ul>
+        <p>Most developers are honestly at the first two levels, and that is fine for most roles. Use the keywords for your level, and prepare for interview questions one level deeper.</p>
+
+        <h2>Kafka keywords by level</h2>
+        <p><strong>Core</strong></p>
+        <ul>
+          <li>Apache Kafka, topics, partitions, offsets, consumer groups</li>
+          <li>Producers and consumers, message keys</li>
+          <li>Spring Kafka: <code>KafkaTemplate</code>, <code>@KafkaListener</code></li>
+        </ul>
+        <p><strong>Design</strong></p>
+        <ul>
+          <li>Event-driven architecture, event schemas, Avro or JSON Schema</li>
+          <li>Schema Registry, backward-compatible schema changes</li>
+          <li>Kafka Streams or Kafka Connect, if you used them</li>
+        </ul>
+        <p><strong>Reliability</strong></p>
+        <ul>
+          <li>At-least-once delivery, idempotent consumers, deduplication</li>
+          <li>Retry topics, dead-letter topics (DLT), error handlers</li>
+          <li>Message ordering per key, consumer lag monitoring</li>
+          <li>Transactional outbox pattern</li>
+        </ul>
+        <p><strong>Operations</strong></p>
+        <ul>
+          <li>Replication factor, partition count and rebalancing</li>
+          <li>Managed Kafka services such as Confluent Cloud or Amazon MSK</li>
+          <li>Throughput and lag tuning, monitoring with Prometheus and Grafana</li>
         </ul>
 
-        <h2>Good vs bad resume bullet example</h2>
-        <p><strong>Weak:</strong> Used Kafka for messaging between services.</p>
-        <p><strong>Stronger:</strong> Implemented Spring Kafka consumers with retry handling, dead-letter topic routing, idempotent processing keys, and monitoring for lag during high-volume order events.</p>
+        <h2>Bullet examples by level</h2>
+        <p><strong>Consumer developer:</strong> Built Spring Kafka consumers that update customer loyalty points from order events, with validation and error logging for malformed messages.</p>
+        <p><strong>Event design:</strong> Designed the order-events topic, keyed by order ID so all events for one order are processed in sequence, and documented the event schema shared by three consuming teams.</p>
+        <p><strong>Reliability:</strong> Made the payment consumer idempotent using a processed-event table and added retry and dead-letter topics, so a downstream outage no longer caused duplicate or lost payments.</p>
+        <p><strong>Reliability:</strong> Added consumer-lag alerts, which caught a stuck consumer during a release before customers noticed delayed notifications.</p>
+        <p><strong>Operations:</strong> Increased partitions and consumer instances for the clickstream topic after measuring lag during sales events, keeping processing within the reporting deadline.</p>
+
+        <h2>Used RabbitMQ, ActiveMQ or JMS instead?</h2>
+        <p>Do not write Kafka if you did not use it. Messaging experience transfers well, so describe what you did in general terms that a Kafka job still values: asynchronous processing, retries, dead-letter queues, idempotent consumers, and decoupling services. Then name the actual tool. If you want to add Kafka itself, build a small project with a producer, a consumer group, a retry topic and a dead-letter topic, and list it under projects.</p>
 
         <h2>Common mistakes</h2>
         <ul>
-              <li>Claiming Kafka without knowing producer/consumer basics.</li>
-              <li>Not explaining failure handling.</li>
-              <li>Ignoring duplicate events and idempotency.</li>
-              <li>Missing operational keywords like lag, retries, and DLQ.</li>
+          <li>Listing Kafka in skills with no bullet showing what you built with it.</li>
+          <li>Claiming "exactly-once processing" without being able to explain how it was achieved.</li>
+          <li>Describing Kafka as a queue and nothing more, with no mention of partitions, keys or consumer groups.</li>
+          <li>Leaving out failure handling, which is what most Kafka interview questions are about.</li>
         </ul>
 
         <h2>How JavaJobFit helps</h2>
-        <p>JavaJobFit can identify when a Kafka-heavy job description expects messaging depth your resume does not yet show.</p>
+        <p>Paste your resume and a Kafka-heavy job description. JavaJobFit shows which messaging and event-driven skills the job asks for that your resume does not mention yet, so you can add the ones you have actually used in the right place.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Related Java resume resources</h2>
         <ul>
               <li><a href="microservices-java-resume-keywords.html">Microservices Java Resume Keywords</a></li>
+              <li><a href="java-interview-questions-from-job-description.html">Java Interview Questions from a Job Description</a></li>
               <li><a href="senior-java-developer-resume.html">Senior Java Developer Resume</a></li>
-              <li><a href="backend-developer-resume-optimizer.html">Backend Developer Resume Optimizer</a></li>
-              <li><a href="java-interview-questions-from-job-description.html">Java Interview Questions from Job Description</a></li>
+              <li><a href="java-resume-skills-list.html">Java Resume Skills List</a></li>
         </ul>
 
         <h2>Privacy note</h2>

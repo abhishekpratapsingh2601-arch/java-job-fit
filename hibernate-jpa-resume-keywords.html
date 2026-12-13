@@ -70,51 +70,82 @@
     <main class="legal-page">
       <article class="legal-card seo-resource-card">
         <p class="eyebrow">JavaJobFit Resource</p>
-        <h1>Hibernate JPA Resume Keywords</h1>
-        <p>Most Spring Boot backend roles touch persistence. A strong Java resume does not just say “database.” It shows how you mapped entities, wrote repositories, handled transactions, optimized queries, and avoided common JPA pitfalls.</p>
+        <h1>Hibernate and JPA Resume Keywords</h1>
+        <p>Almost every Spring Boot job expects JPA, so simply writing "Hibernate" adds little. What makes a resume stand out is evidence that you understand what Hibernate does underneath: how entities map to tables, when queries run, and how you fixed performance problems it caused. This page lists the keywords job descriptions use, explains how to spell them so ATS tools match, and gives bullet examples.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Who this page is for</h2>
-        <p>Java developers applying for backend roles that mention Hibernate, JPA, Spring Data, SQL, PostgreSQL, MySQL, or database performance.</p>
+        <p>Java developers who use Hibernate, JPA or Spring Data JPA at work or in projects and want their resume to show more than the framework name.</p>
 
-        <h2>Important Java/backend keywords</h2>
+        <h2>Match the job's wording exactly</h2>
+        <p>Job descriptions refer to the same technology in several ways: "JPA", "Hibernate", "Spring Data JPA", "ORM", or "JPA/Hibernate". An ATS may match the exact phrase, so use the job's wording where it is true for you. A simple approach is one skills entry such as <em>Spring Data JPA / Hibernate (JPA)</em>, and the job's exact term inside at least one bullet.</p>
+
+        <h2>Keywords, from basic to advanced</h2>
+        <p><strong>Mapping</strong></p>
         <ul>
-              <li>Hibernate</li>
-              <li>JPA</li>
-              <li>Spring Data JPA</li>
-              <li>Entity mapping</li>
-              <li>Repository</li>
-              <li>Transactions</li>
-              <li>Lazy loading</li>
-              <li>N+1 queries</li>
-              <li>JPQL</li>
-              <li>Native query</li>
-              <li>Indexes</li>
-              <li>Query tuning</li>
+          <li>Entity mapping, <code>@Entity</code>, <code>@OneToMany</code>, <code>@ManyToOne</code>, <code>@ManyToMany</code></li>
+          <li>Embeddables, inheritance mapping, composite keys</li>
+        </ul>
+        <p><strong>Querying</strong></p>
+        <ul>
+          <li>Spring Data JPA repositories, derived queries</li>
+          <li>JPQL, native queries, Criteria API, Specifications</li>
+          <li>Projections and DTO queries, pagination and sorting</li>
+        </ul>
+        <p><strong>Transactions and concurrency</strong></p>
+        <ul>
+          <li><code>@Transactional</code>, propagation, isolation levels</li>
+          <li>Optimistic locking with <code>@Version</code>, pessimistic locking</li>
+        </ul>
+        <p><strong>Performance</strong></p>
+        <ul>
+          <li>Lazy and eager loading, the N+1 query problem</li>
+          <li>Fetch joins, entity graphs, batch fetching</li>
+          <li>Second-level cache, query plans and indexes, connection pooling (HikariCP)</li>
+        </ul>
+        <p><strong>Schema management</strong></p>
+        <ul>
+          <li>Flyway or Liquibase migrations</li>
+          <li>Testing repositories with <code>@DataJpaTest</code> or Testcontainers</li>
         </ul>
 
-        <h2>Good vs bad resume bullet example</h2>
-        <p><strong>Weak:</strong> Worked with database using Hibernate.</p>
-        <p><strong>Stronger:</strong> Modeled JPA entities and repository queries for billing workflows, fixed N+1 query issues with fetch joins, and tuned PostgreSQL indexes for high-volume lookups.</p>
+        <h2>Bullet examples</h2>
+        <p><strong>Weak:</strong> Used Hibernate for database operations.<br />
+        <strong>Stronger:</strong> Modelled the policy, customer and claims entities with JPA relationships and Spring Data repositories, replacing hand-written JDBC code in the claims module.</p>
+        <p><strong>Weak:</strong> Improved database performance.<br />
+        <strong>Stronger:</strong> Found an N+1 problem in the order-history API with Hibernate SQL logging and fixed it with an entity graph, reducing it from one query per order to a single query.</p>
+        <p><strong>Weak:</strong> Handled concurrency issues.<br />
+        <strong>Stronger:</strong> Added optimistic locking with <code>@Version</code> to seat bookings, so two users can no longer book the same seat; the losing request gets a clear 409 response.</p>
+        <p><strong>Weak:</strong> Wrote complex queries.<br />
+        <strong>Stronger:</strong> Built a filterable search for the admin portal with JPA Specifications and DTO projections, returning only the needed columns with pagination.</p>
+        <p><strong>Weak:</strong> Managed database changes.<br />
+        <strong>Stronger:</strong> Introduced Flyway migrations so every environment's schema is created from version-controlled scripts, ending manual SQL changes before releases.</p>
+
+        <h2>Where JPA belongs on the resume</h2>
+        <ul>
+          <li><strong>Skills section:</strong> Spring Data JPA, Hibernate, and the database you used, such as PostgreSQL or MySQL.</li>
+          <li><strong>Experience bullets:</strong> at least one bullet showing data modelling and one showing a performance or correctness fix.</li>
+          <li><strong>Summary:</strong> only if data-heavy work is central to the role you want.</li>
+        </ul>
 
         <h2>Common mistakes</h2>
         <ul>
-              <li>Mentioning JPA without SQL or transaction context.</li>
-              <li>Ignoring performance problems like N+1 queries.</li>
-              <li>Not naming the database.</li>
-              <li>Overclaiming tuning work when you only wrote CRUD repositories.</li>
+          <li>Writing "Hibernate" in skills and never mentioning data work in the bullets.</li>
+          <li>Ignoring SQL. Strong JPA developers still read query plans and write native SQL when needed.</li>
+          <li>Leaving out migrations and repository tests, which teams value highly.</li>
+          <li>Claiming "expert in Hibernate" without being able to explain lazy loading or the N+1 problem.</li>
         </ul>
 
         <h2>How JavaJobFit helps</h2>
-        <p>JavaJobFit checks whether your resume reflects the persistence keywords in the target job and suggests truthful places to add database evidence.</p>
+        <p>JavaJobFit treats Hibernate, JPA and Spring Data JPA as related skills, so it can tell when a job wants data-layer experience that your resume does not show yet. Paste your resume and a job description to see which data and persistence keywords are missing.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Related Java resume resources</h2>
         <ul>
               <li><a href="spring-boot-resume-keywords.html">Spring Boot Resume Keywords</a></li>
               <li><a href="rest-api-resume-bullet-examples.html">REST API Resume Bullet Examples</a></li>
-              <li><a href="spring-boot-developer-resume.html">Spring Boot Developer Resume</a></li>
-              <li><a href="java-developer-resume-checker.html">Java Developer Resume Checker</a></li>
+              <li><a href="java-resume-skills-list.html">Java Resume Skills List</a></li>
+              <li><a href="java-developer-resume-2-to-3-years-experience.html">Java Developer Resume for 2-3 Years Experience</a></li>
         </ul>
 
         <h2>Privacy note</h2>

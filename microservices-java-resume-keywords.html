@@ -71,50 +71,89 @@
       <article class="legal-card seo-resource-card">
         <p class="eyebrow">JavaJobFit Resource</p>
         <h1>Microservices Java Resume Keywords</h1>
-        <p>Microservices is one of the most misused resume words. A strong Java resume explains service boundaries, communication, data ownership, failure handling, deployment, and monitoring. If you only write “worked on microservices,” the keyword is weak.</p>
+        <p>"Microservices" is one of the most over-used words on Java resumes. Because so many candidates claim it, interviewers test it hard: how did your services talk to each other, what happened when one of them was down, and who owned which data? A strong microservices resume answers those questions in the bullets before anyone asks.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Who this page is for</h2>
-        <p>Java and Spring Boot developers applying for distributed systems, platform, backend, or microservices roles.</p>
+        <p>Java and Spring Boot developers who have worked on systems made of several services and want to describe that work clearly, or who are applying to microservices roles from a monolith background.</p>
 
-        <h2>Important Java/backend keywords</h2>
+        <h2>What counts as microservices experience</h2>
+        <p>Be honest with yourself about which of these describes your work:</p>
         <ul>
-              <li>Microservices</li>
-              <li>Service boundaries</li>
-              <li>Spring Boot</li>
-              <li>REST/gRPC</li>
-              <li>Kafka</li>
-              <li>Event-driven architecture</li>
-              <li>Resilience</li>
-              <li>Circuit breaker</li>
-              <li>Docker</li>
-              <li>Kubernetes</li>
-              <li>Observability</li>
-              <li>Distributed tracing</li>
+          <li><strong>You built or changed one service in a larger system.</strong> That is real microservices experience. Say "developed the X service in a microservices platform".</li>
+          <li><strong>You worked on how services communicate:</strong> REST clients, Kafka events, retries, timeouts. That is stronger and worth its own bullets.</li>
+          <li><strong>You split a monolith or designed service boundaries.</strong> That is design experience; describe the decisions you made.</li>
+          <li><strong>You worked on one Spring Boot application with several modules.</strong> That is a modular monolith, not microservices. Describe it accurately; it is still good experience.</li>
         </ul>
 
-        <h2>Good vs bad resume bullet example</h2>
-        <p><strong>Weak:</strong> Worked on Java microservices project.</p>
-        <p><strong>Stronger:</strong> Built Spring Boot microservices with separate data ownership, REST contracts, Kafka event publishing, retry handling, Docker packaging, and dashboards for error-rate monitoring.</p>
+        <h2>Keywords, grouped by what they prove</h2>
+        <p><strong>Communication between services</strong></p>
+        <ul>
+          <li>REST, OpenFeign, WebClient, gRPC</li>
+          <li>Kafka or RabbitMQ events, event-driven architecture</li>
+          <li>API gateway, service discovery (Eureka, Consul, or Kubernetes services)</li>
+        </ul>
+        <p><strong>Resilience</strong></p>
+        <ul>
+          <li>Circuit breaker, retries, timeouts, bulkheads (Resilience4j)</li>
+          <li>Idempotency, dead-letter queues, graceful degradation</li>
+        </ul>
+        <p><strong>Data</strong></p>
+        <ul>
+          <li>Database per service, eventual consistency</li>
+          <li>Saga pattern, outbox pattern</li>
+          <li>Distributed caching with Redis</li>
+        </ul>
+        <p><strong>Deployment and operations</strong></p>
+        <ul>
+          <li>Docker, Kubernetes, Helm, CI/CD pipelines</li>
+          <li>Centralised configuration (Spring Cloud Config or Kubernetes ConfigMaps)</li>
+          <li>Distributed tracing, metrics, centralised logging: OpenTelemetry, Zipkin, Prometheus, Grafana, ELK</li>
+        </ul>
+
+        <h2>Bullet examples</h2>
+        <p><strong>Weak:</strong> Worked on microservices using Spring Boot.<br />
+        <strong>Stronger:</strong> Developed the inventory service in a 12-service Spring Boot platform, exposing stock APIs to the order and catalogue services and publishing stock-change events to Kafka.</p>
+        <p><strong>Weak:</strong> Implemented circuit breaker.<br />
+        <strong>Stronger:</strong> Added Resilience4j timeouts and a circuit breaker around the pricing-service client, so checkout falls back to cached prices instead of hanging when pricing is slow.</p>
+        <p><strong>Weak:</strong> Used Kafka for communication.<br />
+        <strong>Stronger:</strong> Replaced a synchronous call chain between order, payment and notification services with Kafka events and an outbox table, removing lost notifications after partial failures.</p>
+        <p><strong>Weak:</strong> Handled deployments on Kubernetes.<br />
+        <strong>Stronger:</strong> Containerised four services and wrote their Helm charts with health and readiness probes, enabling rolling deploys without downtime.</p>
+        <p><strong>Weak:</strong> Did monitoring.<br />
+        <strong>Stronger:</strong> Added trace IDs across service calls and Grafana dashboards per service, so the team could locate a failing hop in minutes instead of reading logs from every service.</p>
+        <p>Only use numbers you know, such as the number of services in the platform.</p>
+
+        <h2>Coming from a monolith?</h2>
+        <p>Many microservices roles are filled by developers who worked on monoliths. Show the transferable parts: clear module boundaries, REST APIs consumed by other teams, integration with external systems, asynchronous jobs, and production debugging. Then add one personal project with two or three Spring Boot services that talk over REST and Kafka, run in Docker Compose, and handle a failure case. Describe it as a project, not as work experience.</p>
+
+        <h2>What interviewers check</h2>
+        <ul>
+          <li>Why the system was split the way it was, and what you would do differently.</li>
+          <li>What happens to a request when a downstream service is down or slow.</li>
+          <li>How a transaction that spans two services stays consistent.</li>
+          <li>How you trace a single request across services when something fails.</li>
+        </ul>
+        <p>If your resume says microservices, prepare one real example for each.</p>
 
         <h2>Common mistakes</h2>
         <ul>
-              <li>Using microservices for any multi-module app.</li>
-              <li>Not mentioning communication patterns.</li>
-              <li>Ignoring failure handling and observability.</li>
-              <li>Forgetting data consistency or transaction boundaries.</li>
+          <li>Calling a modular monolith "microservices architecture".</li>
+          <li>Listing Spring Cloud, Kubernetes and Kafka with no bullet showing any of them.</li>
+          <li>Describing the platform, not your service and your decisions.</li>
+          <li>No resilience or observability work at all. These are what separate microservices experience from "several Spring Boot apps".</li>
         </ul>
 
         <h2>How JavaJobFit helps</h2>
-        <p>JavaJobFit compares your microservices wording with the target job and highlights missing system-design, messaging, and deployment keywords.</p>
+        <p>Paste your resume and a microservices job description. JavaJobFit shows which communication, resilience, data and deployment skills the job asks for that your resume does not mention yet, and suggests honest bullets for the ones you have done.</p>
         <a class="page-cta" href="index.html">Analyze my Java resume</a>
 
         <h2>Related Java resume resources</h2>
         <ul>
-              <li><a href="spring-boot-resume-keywords.html">Spring Boot Resume Keywords</a></li>
               <li><a href="kafka-resume-keywords-java-developer.html">Kafka Resume Keywords for Java Developers</a></li>
+              <li><a href="spring-boot-resume-keywords.html">Spring Boot Resume Keywords</a></li>
               <li><a href="senior-java-developer-resume.html">Senior Java Developer Resume</a></li>
-              <li><a href="backend-developer-resume-optimizer.html">Backend Developer Resume Optimizer</a></li>
+              <li><a href="java-developer-resume-3-years-experience.html">Java Developer Resume for 3 Years Experience</a></li>
         </ul>
 
         <h2>Privacy note</h2>
